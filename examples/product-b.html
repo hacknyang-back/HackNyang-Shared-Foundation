@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- Example B: server-rendered, several real pages. The server writes <main>; the shell adopts it. Flat menu, counts instead of percentages.
+     All data is invented. Opens from file://. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예제 B · 접수·처리형 제품</title>
+<script src="../dist/hn-foundation.js" data-hn-auto data-hn-prefix="sample-b" data-hn-design="classic"></script>
+<link rel="stylesheet" href="../dist/hn-fonts.css">
+<link rel="stylesheet" href="../dist/hn-foundation.css">
+<link rel="stylesheet" href="brands/sample-b.css">
+<link rel="stylesheet" href="examples.css">
+</head>
+<body class="hn">
+<main id="page"><div class="hn-page">
+  <header class="hn-page-head"><div><h1 class="hn-h1">접수 현황</h1><p class="hn-lead">서버가 만든 본문에 공통 틀만 씌운 화면입니다. 숫자는 예제 값입니다.</p></div></header>
+  <div class="hn-bento">
+    <div class="s8" id="numbers"></div><div class="s4 wide" id="verdict"></div>
+    <section class="hn-panel"><div class="hn-table-wrap"><table class="hn-table stack">
+      <thead><tr><th>번호</th><th>제목</th><th>상태</th><th class="num">경과</th></tr></thead>
+      <tbody>
+        <tr><td data-label="번호">#1042</td><td data-label="제목">로그인 화면이 열리지 않음</td><td data-label="상태"><span class="hn-badge err">기한 지남</span></td><td class="num" data-label="경과">26시간</td></tr>
+        <tr><td data-label="번호">#1041</td><td data-label="제목">장비 교체 요청</td><td data-label="상태"><span class="hn-badge warn">처리 중</span></td><td class="num" data-label="경과">5시간</td></tr>
+        <tr><td data-label="번호">#1040</td><td data-label="제목">계정 추가</td><td data-label="상태"><span class="hn-badge ok">완료</span></td><td class="num" data-label="경과">1시간</td></tr>
+      </tbody></table></div><div class="hn-table-foot">3개 · 예제 데이터</div></section>
+  </div></div></main>
+<div id="app"></div>
+<script src="product-b.js"></script>
+</body>
+</html>

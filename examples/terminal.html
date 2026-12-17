@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Example C: a terminal-first product takes the tokens only. No shared sidebar, no shared script, no key is intercepted. -->
+<html lang="ko" data-theme="dark" data-design="ember">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예제 C · 터미널 중심 제품 (토큰만)</title>
+<link rel="stylesheet" href="../dist/hn-fonts.css">
+<link rel="stylesheet" href="../dist/hn-tokens.css">
+<style>
+  body { margin: 0; height: 100dvh; display: grid; grid-template-rows: 28px 1fr; background: var(--hn-code-bg); color: var(--hn-code-text); font: 13px/1.5 var(--hn-font-mono); }
+  header { display: flex; align-items: center; gap: 14px; padding: 0 12px; background: var(--hn-code-bg-2); border-bottom: 1px solid var(--hn-code-line); font-size: 12px; }
+  header b { color: var(--hn-brand); } header .ok { color: var(--hn-ok); } header .r { margin-left: auto; color: var(--hn-code-muted); }
+  pre { margin: 0; padding: 10px 12px; overflow: auto; font: inherit; }
+</style>
+</head>
+<body><header><b>예제 C</b><span>node-01</span><span class="ok">● 연결됨</span><span class="r">예제 화면 · 실제 세션 아님</span></header>
+<pre tabindex="0" aria-label="터미널 예제">operator@node-01:~$ sample --status
+collector   running
+storage     running
+
+operator@node-01:~$ _</pre></body>
+</html>
