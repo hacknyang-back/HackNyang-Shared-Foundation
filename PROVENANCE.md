@@ -15,12 +15,13 @@
 | `src/js/hn-status.js` | `pages/dashboard.js`, `dashboard-views.js`, `app.js` 의 `route()` | 판정·최신성·페이지 교체 규칙을 일반화한 새 코드 |
 | `tools/check_contrast.py` | `scripts/check_designs.py` | 4모드와 제품 브랜드 파일용으로 바꿈 |
 | `tools/build.py` | `scripts/build_design_package.py` 의 생성·`--check` 방식 | 새로 씀 |
-| `tests/fixtures/hads-1.0.0/` | HADS 1.0.0 | 호환 시험용 원본. 배포물(`dist/`)에 들어가지 않음 |
+| `tests/fixtures/hads-1.0.0/` | HADS 1.0.0 | 호환 시험용 원본. 저장소와 릴리스 압축 파일에는 들어 있고, `dist/` 와 `vendor.py` 가 제품에 복사하는 파일에는 없음 |
 | `fonts/` | `lac/static/vendor/fonts/` | 동일 (SIL OFL 1.1) |
 
 ## 가져오지 않은 것
 
 - 마스코트 이미지(Prompt)와 LAC 브랜드 파일, Orbit, LAC 의 메뉴·화면·API·root 헬퍼·캐시·인증·DB.
 - **LAC `js/ui.js` 의 아이콘.** LAC 문서는 자체 제작으로 적고 있지만 일부 path(`activity`, `package` 등)가 공개 아이콘 세트 Feather(MIT)·Lucide(ISC)와 같은 모양으로 보인다.
-  출처를 확인할 수 없어 쓰지 않았고, 이 패키지의 아이콘(`src/js/hn-dom.js`)은 새로 그렸다. LAC 쪽 표기는 LAC 에서 따로 확인할 일이다.
+  출처를 확인할 수 없어 쓰지 않았고, 이 패키지의 아이콘(`src/js/hn-dom.js`)은 새로 그렸다.
+  단, 시험 자료 `tests/fixtures/hads-1.0.0/examples/` 의 HADS 예제 HTML 은 원본 그대로이므로 그 안의 기호도 원본 그대로다. LAC 쪽 표기는 LAC 에서 따로 확인할 일이다.
 - 예제의 제품 이름·색·표식·숫자는 모두 지어낸 것이다. LAC 이외 제품의 공식 색과 마스코트는 받지 않았고 추정하지 않았다.
